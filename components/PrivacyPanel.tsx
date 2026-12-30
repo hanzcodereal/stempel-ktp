@@ -13,7 +13,7 @@ const PRIVACY_POINTS = [
     title: 'Diproses 100% di Perangkat Anda',
     description:
       'Semua tahap mulai dari membaca foto hingga menambahkan teks diagonal dikerjakan langsung oleh HTML5 Canvas di memori browser Anda.',
-    tint: 'bg-[#E8C58A] text-[#2B1D14]',
+    tint: 'bg-[#A8643A] text-white',
   },
   {
     icon: EyeOff,
@@ -34,7 +34,7 @@ const PRIVACY_POINTS = [
     title: 'Tips Penggunaan Aman',
     description:
       'Selalu tulis keperluan dan nama penerima secara spesifik beserta tanggal kirim. Jika suatu saat file bocor, sumber kebocoran jauh lebih mudah dilacak.',
-    tint: 'bg-[#D2BCA1] text-[#2B1D14]',
+    tint: 'bg-[#A8643A] text-white',
   },
 ] as const;
 
