@@ -9,6 +9,7 @@ import React, {
   useSyncExternalStore,
 } from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
 import { CreditCard, ShieldCheck, Stamp, Upload } from 'lucide-react';
 import {
   DEFAULT_JPEG_QUALITY,
@@ -453,12 +454,6 @@ export function StempelKtpApp() {
               <span className="font-display text-[15px] font-normal tracking-normal text-[#2B1D14] whitespace-nowrap">
                 Stempel KTP
               </span>
-              <span className="text-[#C9B398]" aria-hidden="true">
-                ·
-              </span>
-              <span className="text-xs font-medium text-[#5C4A3D] whitespace-nowrap">
-                Lokal
-              </span>
             </div>
             <div className="flex items-center gap-2 shrink-0">
               <PWAInstallButton />
@@ -653,9 +648,15 @@ export function StempelKtpApp() {
               Seluruh pemrosesan gambar berlangsung lokal di browser. Pastikan
               keperluan dan penerima sudah sesuai sebelum menyimpan.
             </p>
-            <p className="font-mono text-[11px] font-medium tracking-[0.08em] text-[#5C4A3D] uppercase whitespace-nowrap shrink-0">
-              POWERED BY SANN404 FORUM GROUP
-            </p>
+            <div className="flex flex-wrap items-center gap-x-5 gap-y-2 shrink-0">
+              <nav aria-label="Halaman lain" className="flex items-center gap-4 text-xs font-medium text-[#5C4A3D]">
+                <Link href="/tentang" className="hover:text-[#A8643A] transition-colors">Tentang aplikasi</Link>
+                <Link href="/developer" className="hover:text-[#A8643A] transition-colors">Developer</Link>
+              </nav>
+              <p className="font-mono text-[11px] font-medium tracking-[0.08em] text-[#5C4A3D] uppercase whitespace-nowrap">
+                POWERED BY HANZ DEV OFFICIAL
+              </p>
+            </div>
           </div>
         </footer>
       </div>
