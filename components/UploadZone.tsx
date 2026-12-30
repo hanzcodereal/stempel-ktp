@@ -222,10 +222,10 @@ export function UploadZone({
       {warningMessage && !errorMessage && (
         <div
           role="status"
-          className="flex items-start gap-2.5 rounded-xl border border-[#EBD0A0] bg-[#FBF1DC] px-3.5 py-2.5 text-xs text-[#5A3A1B]"
+          className="flex items-start gap-2.5 rounded-xl border border-[#D2BCA1] bg-[#F3EBDF] px-3.5 py-2.5 text-xs text-[#5C4A3D]"
         >
           <AlertTriangle
-            className="w-4 h-4 shrink-0 mt-0.5 text-[#7A4B22]"
+            className="w-4 h-4 shrink-0 mt-0.5 text-[#8A4F2A]"
             aria-hidden="true"
           />
           <p className="leading-relaxed font-medium">{warningMessage}</p>
