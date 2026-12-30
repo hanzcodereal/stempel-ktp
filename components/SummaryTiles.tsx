@@ -35,16 +35,16 @@ export function SummaryTiles({
         <button
           type="button"
           onClick={onJumpUpload}
-          className="text-left rounded-2xl bg-[#E8C58A] hover:bg-[#E3B873] px-3 sm:px-4 py-3.5 sm:py-4 flex items-center gap-2.5 sm:gap-3.5 transition-transform duration-150 hover:-translate-y-0.5 active:translate-y-0 cursor-pointer min-h-[72px] sm:min-h-[76px] focus-visible:outline-2 focus-visible:outline-[#A8643A]"
+          className="text-left rounded-2xl bg-[#A8643A] hover:bg-[#8A4F2A] px-3 sm:px-4 py-3.5 sm:py-4 flex items-center gap-2.5 sm:gap-3.5 transition-transform duration-150 hover:-translate-y-0.5 active:translate-y-0 cursor-pointer min-h-[72px] sm:min-h-[76px] focus-visible:outline-2 focus-visible:outline-[#A8643A]"
         >
-          <span className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white/55 text-[#2B1D14] flex items-center justify-center shrink-0">
+          <span className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white/20 text-white flex items-center justify-center shrink-0">
             <ImageIcon className="w-[17px] h-[17px] sm:w-[18px] sm:h-[18px]" aria-hidden={true} />
           </span>
           <div className="min-w-0">
-            <p className="text-base sm:text-xl font-bold text-[#2B1D14] leading-tight truncate tabular-nums">
+            <p className="text-base sm:text-xl font-bold text-white leading-tight truncate tabular-nums">
               {photoMeta ? 'Siap' : 'Kosong'}
             </p>
-            <p className="text-xs font-medium text-[#5A3A1B] truncate tabular-nums">
+            <p className="text-xs font-medium text-[#F1E3D3] truncate tabular-nums">
               {photoMeta ? `${photoMeta.width}×${photoMeta.height}` : 'Foto KTP'}
             </p>
           </div>
@@ -90,16 +90,16 @@ export function SummaryTiles({
         <button
           type="button"
           onClick={onJumpPreview}
-          className="text-left rounded-2xl bg-[#D2BCA1] hover:bg-[#C9B398] px-3 sm:px-4 py-3.5 sm:py-4 flex items-center gap-2.5 sm:gap-3.5 transition-transform duration-150 hover:-translate-y-0.5 active:translate-y-0 cursor-pointer min-h-[72px] sm:min-h-[76px] focus-visible:outline-2 focus-visible:outline-[#A8643A]"
+          className="text-left rounded-2xl bg-[#A8643A] hover:bg-[#8A4F2A] px-3 sm:px-4 py-3.5 sm:py-4 flex items-center gap-2.5 sm:gap-3.5 transition-transform duration-150 hover:-translate-y-0.5 active:translate-y-0 cursor-pointer min-h-[72px] sm:min-h-[76px] focus-visible:outline-2 focus-visible:outline-[#A8643A]"
         >
-          <span className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white/55 text-[#2B1D14] flex items-center justify-center shrink-0">
+          <span className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white/20 text-white flex items-center justify-center shrink-0">
             <Download className="w-[17px] h-[17px] sm:w-[18px] sm:h-[18px]" aria-hidden={true} />
           </span>
           <div className="min-w-0">
-            <p className="text-base sm:text-xl font-bold text-[#2B1D14] leading-tight truncate uppercase">
+            <p className="text-base sm:text-xl font-bold text-white leading-tight truncate uppercase">
               {exportFormat === 'jpeg' ? 'JPG' : 'PNG'}
             </p>
-            <p className="text-xs font-medium text-[#8A4F2A] truncate">
+            <p className="text-xs font-medium text-[#F1E3D3] truncate">
               EXIF bersih
             </p>
           </div>
